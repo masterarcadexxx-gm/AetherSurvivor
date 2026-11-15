@@ -51,7 +51,7 @@
 	th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
 	th { color: var(--sub); font-weight: 600; white-space: nowrap; }
 	.note { color: var(--sub); font-size: .92rem; }
-	a { color: var(--accent); }
+	a { color: var(--accent); overflow-wrap: anywhere; }
 	.table-wrap { overflow-x: auto; }
 </style>
 </head>
@@ -71,7 +71,8 @@
 	<section class="policy" id="ko" lang="ko">
 		<h2>1. 개요</h2>
 		<p>에테르 마켓 시뮬레이터(이하 "게임")의 개발자(이하 "개발자")는 이용자의 개인정보를 소중히 여기며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 방침은 게임이 어떤 정보를 어떻게 다루는지 설명합니다.</p>
-		<p>게임은 <strong>회원가입·로그인 기능이 없고</strong>, 이름·전화번호·이메일·위치·연락처·사진 등 이용자를 직접 식별할 수 있는 정보를 요구하거나 수집하지 않습니다. 광고, 분석(통계), 결제 SDK도 사용하지 않습니다.</p>
+		<p>게임은 <strong>회원가입·로그인 기능이 없고</strong>, 이름·전화번호·이메일·연락처·사진 등 이용자를 직접 식별할 수 있는 정보를 요구하지 않습니다.</p>
+		<p>게임은 무료로 제공되며, 운영 비용을 위해 <strong>Google AdMob 광고</strong>를 표시합니다. 광고를 위해 처리되는 정보는 아래 4항에서 설명합니다. 그 밖의 분석(통계)·결제 SDK는 사용하지 않습니다.</p>
 
 		<h2>2. 기기 안에만 저장되는 정보</h2>
 		<p>아래 정보는 게임 진행을 위해 <strong>이용자의 기기 안에만</strong> 저장되며, 개발자나 외부 서버로 전송되지 않습니다.</p>
@@ -92,29 +93,49 @@
 		</div>
 		<p>닉네임과 게임 내 행동은 같은 방에 참가한 다른 이용자에게 표시됩니다. 닉네임에 실명 등 개인정보를 넣지 않기를 권장합니다.</p>
 
-		<h2>4. 제3자 제공 및 처리 위탁</h2>
-		<p>개발자는 이용자의 정보를 판매하거나 제3자에게 제공하지 않습니다. 다만 법령에 따라 수사기관 등이 적법한 절차로 요청하는 경우는 예외로 합니다.</p>
-		<p>중계 서버는 Microsoft Azure 클라우드에서 운영됩니다. 서버가 위치한 지역에 따라 온라인 협동 정보가 국외에서 처리될 수 있으며, 위 3항의 목적과 보관 기간을 넘어 이용되지 않습니다.</p>
+		<h2>4. 광고 (Google AdMob)</h2>
+		<p>게임은 Google LLC가 제공하는 광고 서비스 <strong>Google AdMob</strong>을 사용합니다. 광고를 보여 주고, 광고 노출·클릭을 측정하고, 부정 클릭을 막기 위해 AdMob SDK가 이용자의 기기에서 아래 정보를 수집하여 Google에 전송할 수 있습니다.</p>
+		<div class="table-wrap">
+		<table>
+			<tr><th>항목</th><td>광고 ID(Android 광고 ID), IP 주소와 이를 통해 추정한 대략적인 위치(국가·도시 수준), 기기 정보(기기 모델, OS 버전, 언어, 화면 크기 등), 앱 이용 정보(광고 노출·클릭, 앱 실행 등), 오류 및 진단 정보</td></tr>
+			<tr><th>목적</th><td>광고 표시, 맞춤형 광고 제공, 광고 성과 측정, 부정 행위 방지 및 보안</td></tr>
+			<tr><th>제공받는 자</th><td>Google LLC 및 Google 광고 파트너</td></tr>
+			<tr><th>보관</th><td>Google의 정책에 따릅니다. 개발자는 이 정보를 직접 받거나 저장하지 않습니다.</td></tr>
+		</table>
+		</div>
+		<p>Google이 이 정보를 처리하는 방식은 <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Google 서비스를 사용하는 사이트 또는 앱의 정보를 Google이 사용하는 방법</a>에서 확인할 수 있습니다.</p>
+		<p><strong>맞춤형 광고 거부</strong>: Android 기기의 <em>설정 → 개인정보 보호(또는 Google) → 광고</em>에서 광고 ID를 삭제하거나 재설정하면 맞춤형 광고를 받지 않을 수 있습니다. 이 경우에도 광고는 표시되지만 관심사와 무관한 광고가 나옵니다.</p>
+		<p>유럽경제지역(EEA)·영국·스위스 등 동의가 필요한 지역의 이용자에게는 Google의 동의 화면을 표시하며, 동의 여부에 따라 맞춤형 광고 또는 비맞춤형 광고를 제공합니다.</p>
 
-		<h2>5. 기기 권한</h2>
+		<h2>5. 제3자 제공 및 처리 위탁</h2>
+		<p>개발자는 이용자의 정보를 판매하지 않습니다. 위 4항의 광고 서비스(Google)를 제외하고는 이용자의 정보를 제3자에게 제공하지 않으며, 법령에 따라 수사기관 등이 적법한 절차로 요청하는 경우는 예외로 합니다.</p>
+		<p>중계 서버는 Microsoft Azure 클라우드에서 운영됩니다. 서버가 위치한 지역에 따라 온라인 협동 정보가 국외에서 처리될 수 있으며, 위 3항의 목적과 보관 기간을 넘어 이용되지 않습니다. 광고 관련 정보는 Google의 서버(국외 포함)에서 처리됩니다.</p>
+
+		<h2>6. 기기 권한</h2>
 		<ul>
-			<li><strong>인터넷(INTERNET)</strong>: 온라인 협동 기능에서 중계 서버와 연결하기 위해 사용합니다.</li>
+			<li><strong>인터넷(INTERNET)</strong>: 광고를 불러오고, 온라인 협동 기능에서 중계 서버와 연결하기 위해 사용합니다.</li>
+			<li><strong>광고 ID(AD_ID)</strong>: 위 4항의 광고 표시와 측정을 위해 Android 광고 ID에 접근합니다.</li>
 		</ul>
 		<p>그 밖의 권한(위치, 카메라, 마이크, 연락처, 저장공간 등)은 요청하지 않습니다.</p>
 
-		<h2>6. 아동의 개인정보</h2>
-		<p>게임은 이용자를 식별할 수 있는 개인정보를 수집하지 않으며, 만 14세 미만 아동의 개인정보를 알면서 수집하지 않습니다. 보호자께서 자녀의 정보가 처리되었다고 판단하시면 아래 연락처로 알려 주세요. 확인 즉시 삭제하겠습니다.</p>
+		<h2>7. 아동의 개인정보</h2>
+		<p>게임은 만 13세 이상 이용자를 대상으로 하며, 아동을 대상으로 한 서비스가 아닙니다. 만 14세 미만 아동의 개인정보를 알면서 수집하지 않습니다. 보호자께서 자녀의 정보가 처리되었다고 판단하시면 아래 연락처로 알려 주세요. 확인 즉시 필요한 조치를 하겠습니다.</p>
 
-		<h2>7. 이용자의 권리</h2>
-		<p>이용자는 언제든지 자신의 정보에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 기기에 저장된 정보는 앱 삭제로 직접 지울 수 있고, 서버 기록에 대한 요청은 아래 이메일로 보내 주시면 지체 없이 처리합니다.</p>
+		<h2>8. 이용자의 권리</h2>
+		<p>이용자는 언제든지 자신의 정보에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다.</p>
+		<ul>
+			<li>기기에 저장된 정보: 앱을 삭제하거나 앱 데이터를 지우면 삭제됩니다.</li>
+			<li>광고 정보: 기기 설정에서 광고 ID를 삭제하거나 재설정할 수 있습니다. Google이 보유한 정보는 <a href="https://myaccount.google.com/data-and-privacy" rel="noopener" target="_blank">Google 계정의 데이터 및 개인정보 보호</a>에서 관리할 수 있습니다.</li>
+			<li>중계 서버 기록: 아래 이메일로 요청하시면 지체 없이 처리합니다.</li>
+		</ul>
 
-		<h2>8. 안전성 확보 조치</h2>
+		<h2>9. 안전성 확보 조치</h2>
 		<p>서버에는 게임 운영에 필요한 최소한의 정보만 짧은 기간 보관하며, 서버 접근 권한은 개발자로 한정합니다.</p>
 
-		<h2>9. 방침의 변경</h2>
+		<h2>10. 방침의 변경</h2>
 		<p>이 방침이 바뀌면 이 페이지에 변경 내용과 시행일을 게시합니다.</p>
 
-		<h2>10. 문의처</h2>
+		<h2>11. 문의처</h2>
 		<p>개인정보 관련 문의, 열람·삭제 요청은 아래 이메일로 연락해 주세요.<br>
 		이메일: <a href="mailto:cottoncandy9192@gmail.com">cottoncandy9192@gmail.com</a></p>
 	</section>
@@ -123,7 +144,8 @@
 	<section class="policy" id="en" lang="en">
 		<h2>1. Overview</h2>
 		<p>The developer of Aether Market Simulator (the "Game") respects your privacy. This policy explains what information the Game handles and how.</p>
-		<p>The Game has <strong>no account sign-up or login</strong>, and it does not ask for or collect information that directly identifies you, such as your name, phone number, email address, location, contacts or photos. The Game does not use any advertising, analytics or payment SDKs.</p>
+		<p>The Game has <strong>no account sign-up or login</strong>, and it does not ask for information that directly identifies you, such as your name, phone number, email address, contacts or photos.</p>
+		<p>The Game is free and shows <strong>Google AdMob ads</strong> to cover its running costs. Section 4 explains what information is processed for ads. The Game does not use any other analytics or payment SDKs.</p>
 
 		<h2>2. Information stored only on your device</h2>
 		<p>The following information is stored <strong>only on your device</strong> so you can keep playing, and it is never sent to the developer or any server:</p>
@@ -144,29 +166,49 @@
 		</div>
 		<p>Your nickname and in-game actions are shown to the other players in the same room. Please do not put your real name or other personal information in your nickname.</p>
 
-		<h2>4. Sharing and service providers</h2>
-		<p>The developer does not sell your information or share it with third parties, except where required by law, for example a valid request from law enforcement.</p>
-		<p>The relay server runs on Microsoft Azure cloud. Depending on where the server is located, Online Co-op data may be processed outside your country, and it is not used beyond the purposes and retention period in section 3.</p>
+		<h2>4. Advertising (Google AdMob)</h2>
+		<p>The Game uses <strong>Google AdMob</strong>, an advertising service provided by Google LLC. To show ads, measure ad impressions and clicks, and prevent ad fraud, the AdMob SDK may collect the following information on your device and send it to Google:</p>
+		<div class="table-wrap">
+		<table>
+			<tr><th>Data</th><td>Advertising ID (Android advertising ID), IP address and the approximate location derived from it (country or city level), device information (device model, OS version, language, screen size, etc.), app interactions (ad impressions and clicks, app launches, etc.), and crash and diagnostic data</td></tr>
+			<tr><th>Purpose</th><td>Showing ads, personalized advertising, ad measurement, fraud prevention and security</td></tr>
+			<tr><th>Recipients</th><td>Google LLC and Google's advertising partners</td></tr>
+			<tr><th>Retention</th><td>According to Google's policies. The developer does not receive or store this information.</td></tr>
+		</table>
+		</div>
+		<p>You can learn how Google processes this information in the <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">How Google uses information from sites or apps that use our services</a>.</p>
+		<p><strong>Opting out of personalized ads</strong>: on your Android device, go to <em>Settings → Privacy (or Google) → Ads</em> and delete or reset your advertising ID. You will still see ads, but they will not be based on your interests.</p>
+		<p>Users in regions that require consent, such as the European Economic Area, the UK and Switzerland, are shown Google's consent screen and receive personalized or non-personalized ads based on their choice.</p>
 
-		<h2>5. Device permissions</h2>
+		<h2>5. Sharing and service providers</h2>
+		<p>The developer does not sell your information. Apart from the advertising service in section 4 (Google), your information is not shared with third parties, except where required by law, for example a valid request from law enforcement.</p>
+		<p>The relay server runs on Microsoft Azure cloud. Depending on where the server is located, Online Co-op data may be processed outside your country, and it is not used beyond the purposes and retention period in section 3. Advertising data is processed on Google's servers, which may be outside your country.</p>
+
+		<h2>6. Device permissions</h2>
 		<ul>
-			<li><strong>Internet (INTERNET)</strong>: used to connect to the relay server for Online Co-op.</li>
+			<li><strong>Internet (INTERNET)</strong>: used to load ads and to connect to the relay server for Online Co-op.</li>
+			<li><strong>Advertising ID (AD_ID)</strong>: used to access the Android advertising ID for showing and measuring ads, as described in section 4.</li>
 		</ul>
 		<p>The Game does not request any other permissions such as location, camera, microphone, contacts or storage.</p>
 
-		<h2>6. Children's privacy</h2>
-		<p>The Game does not collect information that identifies its players and does not knowingly collect personal information from children. If you are a parent or guardian and believe your child's information has been processed, please contact us and we will delete it promptly.</p>
+		<h2>7. Children's privacy</h2>
+		<p>The Game is intended for users aged 13 and over and is not directed at children. We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child's information has been processed, please contact us and we will take action promptly.</p>
 
-		<h2>7. Your rights</h2>
-		<p>You may ask at any time to access, correct, delete or stop the processing of your information. You can delete on-device data yourself by uninstalling the Game; for server logs, email us and we will respond without delay.</p>
+		<h2>8. Your rights</h2>
+		<p>You may ask at any time to access, correct, delete or stop the processing of your information.</p>
+		<ul>
+			<li>On-device data: deleted when you uninstall the Game or clear its app data.</li>
+			<li>Advertising data: delete or reset your advertising ID in your device settings. Information held by Google can be managed in <a href="https://myaccount.google.com/data-and-privacy" rel="noopener" target="_blank">Data &amp; privacy in your Google Account</a>.</li>
+			<li>Relay server logs: email us and we will respond without delay.</li>
+		</ul>
 
-		<h2>8. Security</h2>
+		<h2>9. Security</h2>
 		<p>The server keeps only the minimum information needed to run the Game, for a short period, and only the developer has access to it.</p>
 
-		<h2>9. Changes to this policy</h2>
+		<h2>10. Changes to this policy</h2>
 		<p>If this policy changes, the updated version and its effective date will be posted on this page.</p>
 
-		<h2>10. Contact</h2>
+		<h2>11. Contact</h2>
 		<p>For privacy questions or requests to access or delete your information, please email:<br>
 		<a href="mailto:cottoncandy9192@gmail.com">cottoncandy9192@gmail.com</a></p>
 		<p class="note">If the Korean and English versions differ, the Korean version prevails.</p>
